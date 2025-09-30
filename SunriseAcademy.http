@@ -1,0 +1,6 @@
+@SunriseAcademy_HostAddress = http://localhost:5028
+
+GET {{SunriseAcademy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
